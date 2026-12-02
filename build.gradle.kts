@@ -39,7 +39,7 @@ mavenPublishing {
 
     pom {
         name.set("cachly-kotlin")
-        description.set("Official Kotlin SDK for cachly.dev – Managed Valkey/Redis cache with semantic AI caching")
+        description.set("Community-maintained Kotlin client for the cachly cache API. cachly is shared team memory for AI coding tools: https://cachly.dev")
         inceptionYear.set("2024")
         url.set("https://cachly.dev")
         licenses {
